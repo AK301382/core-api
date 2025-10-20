@@ -62,13 +62,30 @@ async def health_check():
         "version": "1.0.0"
     }
 
+# Import and include routers
+from Controllers.auth_controller import router as auth_router
+from Controllers.Passenger.passenger_controller import router as passenger_router
+from Controllers.Driver.driver_controller import router as driver_router
+from Controllers.Admin.admin_controller import router as admin_router
+
+app.include_router(auth_router)
+app.include_router(passenger_router)
+app.include_router(driver_router)
+app.include_router(admin_router)
+
 # Root endpoint
 @app.get("/api")
 async def root():
     return {
         "message": "Welcome to Snapp Taxi API",
         "docs": "/docs",
-        "version": "1.0.0"
+        "version": "1.0.0",
+        "endpoints": {
+            "auth": "/api/auth",
+            "passenger": "/api/passenger",
+            "driver": "/api/driver",
+            "admin": "/api/admin"
+        }
     }
 
 if __name__ == "__main__":
