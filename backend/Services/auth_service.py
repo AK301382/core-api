@@ -24,7 +24,18 @@ class AuthService:
         
         # Generate verification code
         code = SecurityService.generate_verification_code()
-        self.verification_codes[request.username] = code
+        
+        # Store verification code in database with expiry
+        await self.verification_codes_collection.update_one(
+            {"username": request.username},
+            {
+                "$set": {
+                    "code": code,
+                    "created_at": datetime.utcnow()
+                }
+            },
+            upsert=True
+        )
         
         if existing_user:
             # User exists, just resend code
