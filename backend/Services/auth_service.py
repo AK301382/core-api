@@ -13,8 +13,7 @@ class AuthService:
         self.user_details = db["user_details"]
         self.drivers = db["drivers"]
         self.roles = db["roles"]
-        # In-memory verification codes (in production use Redis)
-        self.verification_codes: Dict[str, str] = {}
+        self.verification_codes_collection = db["verification_codes"]
     
     async def register_user(self, request: RegisterRequest, role_name: str = "user") -> dict:
         """
