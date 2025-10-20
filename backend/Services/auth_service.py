@@ -115,11 +115,13 @@ class AuthService:
         """
         Verify code and activate user, return tokens
         """
-        # Check verification code
-        if request.username not in self.verification_codes:
+        # Check verification code from database
+        stored_code = await self.verification_codes_collection.find_one({"username": request.username})
+        
+        if not stored_code:
             raise ValueError("کد تأیید نامعتبر است")
         
-        if self.verification_codes[request.username] != request.code:
+        if stored_code["code"] != request.code:
             raise ValueError("کد تأیید اشتباه است")
         
         # Get user
