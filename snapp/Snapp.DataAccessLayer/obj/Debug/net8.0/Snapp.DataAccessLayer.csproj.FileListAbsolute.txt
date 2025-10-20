@@ -1,0 +1,14 @@
+C:\Drivr\projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\bin\Debug\net8.0\Snapp.DataAccessLayer.deps.json
+C:\Drivr\projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\bin\Debug\net8.0\Snapp.DataAccessLayer.runtimeconfig.json
+C:\Drivr\projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\bin\Debug\net8.0\Snapp.DataAccessLayer.dll
+C:\Drivr\projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\bin\Debug\net8.0\Snapp.DataAccessLayer.pdb
+C:\Drivr\projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\obj\Debug\net8.0\Snapp.DataAccessLayer.csproj.AssemblyReference.cache
+C:\Drivr\projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\obj\Debug\net8.0\Snapp.DataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Drivr\projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\obj\Debug\net8.0\Snapp.DataAccessLayer.AssemblyInfoInputs.cache
+C:\Drivr\projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\obj\Debug\net8.0\Snapp.DataAccessLayer.AssemblyInfo.cs
+C:\Drivr\projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\obj\Debug\net8.0\Snapp.DataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Drivr\projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\obj\Debug\net8.0\Snapp.DataAccessLayer.dll
+C:\Drivr\projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\obj\Debug\net8.0\refint\Snapp.DataAccessLayer.dll
+C:\Drivr\projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\obj\Debug\net8.0\Snapp.DataAccessLayer.pdb
+C:\Drivr\projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\obj\Debug\net8.0\Snapp.DataAccessLayer.genruntimeconfig.cache
+C:\Drivr\projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\obj\Debug\net8.0\ref\Snapp.DataAccessLayer.dll

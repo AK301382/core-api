@@ -1,0 +1,45 @@
+C:\Drive\Projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\bin\Debug\netcoreapp3.1\Snapp.DataAccessLayer.deps.json
+C:\Drive\Projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\bin\Debug\netcoreapp3.1\Snapp.DataAccessLayer.runtimeconfig.json
+C:\Drive\Projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\bin\Debug\netcoreapp3.1\Snapp.DataAccessLayer.runtimeconfig.dev.json
+C:\Drive\Projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\bin\Debug\netcoreapp3.1\Snapp.DataAccessLayer.dll
+C:\Drive\Projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\bin\Debug\netcoreapp3.1\Snapp.DataAccessLayer.pdb
+C:\Drive\Projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\obj\Debug\netcoreapp3.1\Snapp.DataAccessLayer.AssemblyInfoInputs.cache
+C:\Drive\Projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\obj\Debug\netcoreapp3.1\Snapp.DataAccessLayer.AssemblyInfo.cs
+C:\Drive\Projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\obj\Debug\netcoreapp3.1\Snapp.DataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Drive\Projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\obj\Debug\netcoreapp3.1\Snapp.DataAccessLayer.dll
+C:\Drive\Projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\obj\Debug\netcoreapp3.1\Snapp.DataAccessLayer.pdb
+C:\Drive\Projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\obj\Debug\netcoreapp3.1\Snapp.DataAccessLayer.genruntimeconfig.cache
+C:\Drive\Samples\SnappTaxi\Snapp.DataAccessLayer\bin\Debug\netcoreapp3.1\Snapp.DataAccessLayer.deps.json
+C:\Drive\Samples\SnappTaxi\Snapp.DataAccessLayer\bin\Debug\netcoreapp3.1\Snapp.DataAccessLayer.runtimeconfig.json
+C:\Drive\Samples\SnappTaxi\Snapp.DataAccessLayer\bin\Debug\netcoreapp3.1\Snapp.DataAccessLayer.runtimeconfig.dev.json
+C:\Drive\Samples\SnappTaxi\Snapp.DataAccessLayer\bin\Debug\netcoreapp3.1\Snapp.DataAccessLayer.dll
+C:\Drive\Samples\SnappTaxi\Snapp.DataAccessLayer\bin\Debug\netcoreapp3.1\Snapp.DataAccessLayer.pdb
+C:\Drive\Samples\SnappTaxi\Snapp.DataAccessLayer\obj\Debug\netcoreapp3.1\Snapp.DataAccessLayer.AssemblyInfoInputs.cache
+C:\Drive\Samples\SnappTaxi\Snapp.DataAccessLayer\obj\Debug\netcoreapp3.1\Snapp.DataAccessLayer.AssemblyInfo.cs
+C:\Drive\Samples\SnappTaxi\Snapp.DataAccessLayer\obj\Debug\netcoreapp3.1\Snapp.DataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Drive\Samples\SnappTaxi\Snapp.DataAccessLayer\obj\Debug\netcoreapp3.1\Snapp.DataAccessLayer.dll
+C:\Drive\Samples\SnappTaxi\Snapp.DataAccessLayer\obj\Debug\netcoreapp3.1\Snapp.DataAccessLayer.pdb
+C:\Drive\Samples\SnappTaxi\Snapp.DataAccessLayer\obj\Debug\netcoreapp3.1\Snapp.DataAccessLayer.genruntimeconfig.cache
+C:\Drive\Projects\OnlineTour\SnappTaxi\Snapp.DataAccessLayer\obj\Debug\netcoreapp3.1\Snapp.DataAccessLayer.csprojAssemblyReference.cache
+C:\Drive\Projects\OnlineTour\New folder\SnappTax-14i\Snapp.DataAccessLayer\bin\Debug\netcoreapp3.1\Snapp.DataAccessLayer.deps.json
+C:\Drive\Projects\OnlineTour\New folder\SnappTax-14i\Snapp.DataAccessLayer\bin\Debug\netcoreapp3.1\Snapp.DataAccessLayer.runtimeconfig.json
+C:\Drive\Projects\OnlineTour\New folder\SnappTax-14i\Snapp.DataAccessLayer\bin\Debug\netcoreapp3.1\Snapp.DataAccessLayer.runtimeconfig.dev.json
+C:\Drive\Projects\OnlineTour\New folder\SnappTax-14i\Snapp.DataAccessLayer\bin\Debug\netcoreapp3.1\Snapp.DataAccessLayer.dll
+C:\Drive\Projects\OnlineTour\New folder\SnappTax-14i\Snapp.DataAccessLayer\bin\Debug\netcoreapp3.1\Snapp.DataAccessLayer.pdb
+C:\Drive\Projects\OnlineTour\New folder\SnappTax-14i\Snapp.DataAccessLayer\obj\Debug\netcoreapp3.1\Snapp.DataAccessLayer.AssemblyInfoInputs.cache
+C:\Drive\Projects\OnlineTour\New folder\SnappTax-14i\Snapp.DataAccessLayer\obj\Debug\netcoreapp3.1\Snapp.DataAccessLayer.AssemblyInfo.cs
+C:\Drive\Projects\OnlineTour\New folder\SnappTax-14i\Snapp.DataAccessLayer\obj\Debug\netcoreapp3.1\Snapp.DataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Drive\Projects\OnlineTour\New folder\SnappTax-14i\Snapp.DataAccessLayer\obj\Debug\netcoreapp3.1\Snapp.DataAccessLayer.dll
+C:\Drive\Projects\OnlineTour\New folder\SnappTax-14i\Snapp.DataAccessLayer\obj\Debug\netcoreapp3.1\Snapp.DataAccessLayer.pdb
+C:\Drive\Projects\OnlineTour\New folder\SnappTax-14i\Snapp.DataAccessLayer\obj\Debug\netcoreapp3.1\Snapp.DataAccessLayer.genruntimeconfig.cache
+C:\Drive\Projects\OnlineTour\SnappTaxi\Snapp\Snapp.DataAccessLayer\bin\Debug\netcoreapp3.1\Snapp.DataAccessLayer.deps.json
+C:\Drive\Projects\OnlineTour\SnappTaxi\Snapp\Snapp.DataAccessLayer\bin\Debug\netcoreapp3.1\Snapp.DataAccessLayer.runtimeconfig.json
+C:\Drive\Projects\OnlineTour\SnappTaxi\Snapp\Snapp.DataAccessLayer\bin\Debug\netcoreapp3.1\Snapp.DataAccessLayer.runtimeconfig.dev.json
+C:\Drive\Projects\OnlineTour\SnappTaxi\Snapp\Snapp.DataAccessLayer\bin\Debug\netcoreapp3.1\Snapp.DataAccessLayer.dll
+C:\Drive\Projects\OnlineTour\SnappTaxi\Snapp\Snapp.DataAccessLayer\bin\Debug\netcoreapp3.1\Snapp.DataAccessLayer.pdb
+C:\Drive\Projects\OnlineTour\SnappTaxi\Snapp\Snapp.DataAccessLayer\obj\Debug\netcoreapp3.1\Snapp.DataAccessLayer.AssemblyInfoInputs.cache
+C:\Drive\Projects\OnlineTour\SnappTaxi\Snapp\Snapp.DataAccessLayer\obj\Debug\netcoreapp3.1\Snapp.DataAccessLayer.AssemblyInfo.cs
+C:\Drive\Projects\OnlineTour\SnappTaxi\Snapp\Snapp.DataAccessLayer\obj\Debug\netcoreapp3.1\Snapp.DataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Drive\Projects\OnlineTour\SnappTaxi\Snapp\Snapp.DataAccessLayer\obj\Debug\netcoreapp3.1\Snapp.DataAccessLayer.dll
+C:\Drive\Projects\OnlineTour\SnappTaxi\Snapp\Snapp.DataAccessLayer\obj\Debug\netcoreapp3.1\Snapp.DataAccessLayer.pdb
+C:\Drive\Projects\OnlineTour\SnappTaxi\Snapp\Snapp.DataAccessLayer\obj\Debug\netcoreapp3.1\Snapp.DataAccessLayer.genruntimeconfig.cache

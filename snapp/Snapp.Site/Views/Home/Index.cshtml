@@ -1,0 +1,35 @@
+@{
+    ViewData["Title"] = "صفحه اصلی";
+}
+
+<div class="text-center">
+    <h1 class="display-4">به سامانه تاکسی اینترنتی خوش آمدید</h1>
+    <p>برای استفاده از خدمات ما، لطفا ثبت نام کنید یا وارد حساب کاربری خود شوید.</p>
+</div>
+
+<div class="row mt-5">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header bg-primary text-white">
+                ثبت نام مسافر
+            </div>
+            <div class="card-body">
+                <h5 class="card-title">به عنوان مسافر ثبت نام کنید</h5>
+                <p class="card-text">با ثبت نام به عنوان مسافر، می‌توانید از خدمات تاکسی اینترنتی ما استفاده کنید.</p>
+                <a asp-controller="Account" asp-action="Register" class="btn btn-primary">ثبت نام مسافر</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                ثبت نام راننده
+            </div>
+            <div class="card-body">
+                <h5 class="card-title">به عنوان راننده ثبت نام کنید</h5>
+                <p class="card-text">با ثبت نام به عنوان راننده، می‌توانید به ناوگان تاکسی اینترنتی ما بپیوندید.</p>
+                <a asp-controller="Account" asp-action="Driver" class="btn btn-success">ثبت نام راننده</a>
+            </div>
+        </div>
+    </div>
+</div>
