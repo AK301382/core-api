@@ -139,7 +139,7 @@ class AuthService:
         )
         
         # Remove used code
-        del self.verification_codes[request.username]
+        await self.verification_codes_collection.delete_one({"username": request.username})
         
         # Generate tokens
         access_token = SecurityService.create_access_token(
